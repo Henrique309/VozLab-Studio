@@ -1,0 +1,17 @@
+VOZLAB STUDIO ENTERPRISE
+
+Conteúdo do pacote (5 arquivos):
+- index.html: estúdio VozLab sem tela de PIN/biometria.
+- manifest.webmanifest: dados para instalação como aplicativo.
+- service-worker.js: cache básico para acesso offline após a primeira visita.
+- icon-192.png e icon-512.png: ícones do aplicativo.
+
+PUBLICAR NO GITHUB PAGES
+1. Extraia o ZIP.
+2. Envie os cinco arquivos para a raiz do repositório VozLab-Studio.
+3. Abra Settings > Pages.
+4. Em Build and deployment, selecione Deploy from a branch.
+5. Escolha a branch main e a pasta /(root), depois clique Save.
+
+NOTA
+O VozLab funciona no navegador e usa os recursos de áudio disponíveis no aparelho. O acesso offline depende de uma primeira abertura online e do suporte do navegador a Service Workers.
